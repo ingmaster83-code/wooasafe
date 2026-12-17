@@ -248,7 +248,7 @@ def page_about():
 <div class="page-head"><h1>데이터 설명</h1><p>정보의 출처와 한계</p></div>
 <h2 class="group-title">📚 출처</h2><p class="lead">소방청 ‘119안전센터 현황’(공공데이터포털 15065056, {ASOF_F} 기준, 주소·전화번호 파일) {len(FIRE):,}곳, 경찰청 ‘전국 지구대 파출소 주소 현황’(15077036, {ASOF_P} 기준) {len(POL):,}곳, ‘전국 치안센터 주소 현황’(15076962) {len(CHI)}곳을 사용했습니다. 주소에서 시도·시군구를 읽을 수 없는 일부 항목은 제외했습니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">위치와 전화번호는 변경될 수 있고 지구대·파출소 전화번호는 데이터에 없습니다. 이 사이트는 긴급 신고 수단이 아니며 {URGENT} 응급처치 안내는 일반 대처 요령으로 의료적 조언을 대신하지 않습니다. AED 설치 위치와 민방위대피소는 아직 반영하지 않았습니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 한계", "우아안전 데이터 출처(소방청·경찰청 공공데이터)와 한계를 공개합니다.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 
@@ -258,7 +258,7 @@ def page_privacy():
 <p class="lead">우아안전(wooasafe.wooahouse.com, 이하 “서비스”)은 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 22일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아안전 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
